@@ -1,0 +1,5 @@
+ticket_id,user,category,impact,urgency,description
+INC001,ravi.k,VPN,High,High,VPN not connecting for entire team
+INC002,anita.s,Password,Low,Medium,Locked out of email account
+INC003,suresh.m,Software,Medium,High,Payroll app throwing 500 error
+INC004,priya.v,Access,Low,Low,Need read access to shared drive
